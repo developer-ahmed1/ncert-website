@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NCERT — National Cyber Emergency Response Team of Pakistan</title>
+<meta name="description" content="NCERT (National CERT of Pakistan) is the government agency under the Cabinet Division responsible for detecting, preventing, and responding to cyber threats across Pakistan's critical infrastructure.">
+<meta name="author" content="Muhammad Ahmed">
+<link rel="icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-32x32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-180x180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Pakistan Government Bar -->
+<div class="status-strip">
+  <div class="status-strip__inner">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-strip__text">NATIONAL THREAT LEVEL: <strong>ELEVATED</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">SOC MONITORING: <strong>ACTIVE 24/7</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">LAST SYNC: <strong id="syncTime">--:--:-- PKT</strong></span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a href="index.html" class="brand">
+      <img src="https://pkcert.gov.pk/assets/images/pk_cert_logo.png" alt="NCERT Pakistan Official Logo" class="brand__logo">
+      <span class="brand__text">
+        <span class="brand__title">NCERT</span>
+        <span class="brand__sub">National CERT of Pakistan</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#departments">Departments</a>
+      <a href="workflow.html">How We Respond</a>
+      <a href="#services">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="contact.html#report" class="btn btn--alert header-cta">Report Incident</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================
+     HERO SECTION (Task 4)
+     ============================================ -->
+<section class="hero">
+  <div class="hero__bg-effects" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__glow-1"></div>
+    <div class="hero__glow-2"></div>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        CABINET DIVISION — GOVERNMENT OF PAKISTAN
+      </div>
+      <h1 class="hero__title">Defending Pakistan's<br>Digital Frontier,<br><span class="hero__title-accent">Around the Clock.</span></h1>
+      <p class="hero__desc">The National Cyber Emergency Response Team (NCERT) is Pakistan's official government body under the Cabinet Division, responsible for detecting, preventing, and responding to cyber threats targeting the nation's critical digital infrastructure.</p>
+      <div class="hero__actions">
+        <a href="contact.html#report" class="btn btn--alert btn--lg">🛡️ Report an Incident</a>
+        <a href="#departments" class="btn btn--ghost btn--lg">Explore Departments →</a>
+      </div>
+      <dl class="hero__stats">
+        <div><dt>24/7</dt><dd>SOC Coverage</dd></div>
+        <div><dt>05</dt><dd>Operational Depts</dd></div>
+        <div><dt>08</dt><dd>Response Stages</dd></div>
+        <div><dt>ISO 27001</dt><dd>Aligned Governance</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__visual-wrap">
+      <svg class="hero__visual" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle class="ring" cx="210" cy="210" r="190"/>
+        <circle class="ring" cx="210" cy="210" r="150"/>
+        <circle class="ring" cx="210" cy="210" r="110"/>
+        <circle class="ring ring--active" cx="210" cy="210" r="70"/>
+        <g class="spoke">
+          <line x1="210" y1="20" x2="210" y2="400"/>
+          <line x1="20" y1="210" x2="400" y2="210"/>
+          <line x1="75" y1="75" x2="345" y2="345"/>
+          <line x1="345" y1="75" x2="75" y2="345"/>
+        </g>
+        <g class="sweep">
+          <path d="M210 210 L210 20 A190 190 0 0 1 345 75 Z" fill="rgba(0,229,155,0.08)"/>
+          <line x1="210" y1="210" x2="210" y2="20" stroke="#00E59B" stroke-width="1.5"/>
+        </g>
+        <!-- Threat nodes -->
+        <circle class="node" cx="210" cy="120" r="5"/>
+        <circle class="node node--alert" cx="300" cy="170" r="5.5"/>
+        <circle class="node" cx="140" cy="300" r="4"/>
+        <circle class="node" cx="310" cy="310" r="3.5"/>
+        <circle class="node node--alert" cx="120" cy="140" r="4.5"/>
+        <circle class="node" cx="270" cy="280" r="3"/>
+        <circle class="node" cx="160" cy="180" r="3.5"/>
+        <!-- Pulse rings -->
+        <circle class="pulse" cx="300" cy="170" r="5" fill="none" stroke="#FFB833" stroke-width="1.5"/>
+        <circle class="pulse" cx="120" cy="140" r="4.5" fill="none" stroke="#FFB833" stroke-width="1.5" style="animation-delay:1.5s"/>
+        <!-- Center -->
+        <circle cx="210" cy="210" r="4" fill="#E8EDF5"/>
+        <circle cx="210" cy="210" r="8" fill="none" stroke="rgba(0,229,155,0.3)" stroke-width="1"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     MANDATE SECTION
+     ============================================ -->
+<section class="mandate">
+  <div class="container mandate__inner">
+    <div class="mandate__label">
+      <p class="eyebrow">OUR MANDATE</p>
+    </div>
+    <div class="mandate__content">
+      <p>Established in 2024 under the Cabinet Division of the Government of Pakistan, NCERT (also known as PKCERT) serves as the national coordination point for cyber incident detection, response, and recovery. We protect critical digital infrastructure through continuous monitoring, rapid incident response, secure engineering, forensic investigation, and capacity building — working across five operational departments, each staffed by specialists accountable for a distinct domain of national cyber resilience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DEPARTMENTS SECTION (Task 5)
+     ============================================ -->
+<section class="departments" id="departments">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">DEPT-01 → DEPT-05</p>
+      <h2>Operational Departments</h2>
+      <p class="section-head__desc">Five specialized departments, five critical mandates. Each handles a distinct domain of Pakistan's national cybersecurity operations.</p>
+    </div>
+
+    <div class="dept-overview-grid">
+
+      <!-- 1. Cyber Security -->
+      <article class="dept-overview-card" id="cyber-security">
+        <div class="icon-badge">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg>
+        </div>
+        <p class="dept-overview-card__tag">DEPT-01</p>
+        <h3>Cyber Security</h3>
+        <p>Proactive defense through network security, endpoint protection, vulnerability assessments, penetration testing, threat intelligence, and security awareness programs.</p>
+        <a href="departments/cyber-security.html" class="dept-overview-card__link">View Department
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 2. SOC -->
+      <article class="dept-overview-card" id="soc">
+        <div class="icon-badge">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21"/></svg>
+        </div>
+        <p class="dept-overview-card__tag">DEPT-02</p>
+        <h3>Security Operations Center</h3>
+        <p>24/7 security monitoring, SIEM operations, incident detection, log monitoring, proactive threat hunting, and rapid incident response.</p>
+        <a href="departments/soc.html" class="dept-overview-card__link">View Department
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 3. Software Development -->
+      <article class="dept-overview-card" id="software-dev">
+        <div class="icon-badge">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 6l-5 6 5 6"/><path d="M16 6l5 6-5 6"/><path d="M13.5 4l-3 16"/></svg>
+        </div>
+        <p class="dept-overview-card__tag">DEPT-03</p>
+        <h3>Software Development</h3>
+        <p>Secure software development for web and mobile applications, API development, DevSecOps integration, and secure coding practices.</p>
+        <a href="departments/software-development.html" class="dept-overview-card__link">View Department
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 4. GRC -->
+      <article class="dept-overview-card" id="grc">
+        <div class="icon-badge">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M8.5 4.6h7a1 1 0 011 1v1h-9v-1a1 1 0 011-1z"/><path d="M8.5 13l2.3 2.3L15.5 11"/></svg>
+        </div>
+        <p class="dept-overview-card__tag">DEPT-04</p>
+        <h3>Governance, Risk &amp; Compliance</h3>
+        <p>Information security policies, risk assessment, compliance management, ISO 27001 alignment, NIST framework, and internal security audits.</p>
+        <a href="departments/grc.html" class="dept-overview-card__link">View Department
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 5. Digital Forensics -->
+      <article class="dept-overview-card" id="digital-forensics">
+        <div class="icon-badge">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3a7 7 0 00-7 7v2a10 10 0 004.5 8.4"/><path d="M12 3a7 7 0 017 7v3c0 2.2-1 4.4-2.3 5.8"/><path d="M9 10a3 3 0 016 0v3c0 3.2-1.6 5.9-4.2 7.6"/><path d="M9 10v3c0 2.2.6 4.3 2 6"/></svg>
+        </div>
+        <p class="dept-overview-card__tag">DEPT-05</p>
+        <h3>Digital Forensics Laboratory</h3>
+        <p>Computer forensics, mobile device forensics, memory forensics, disk analysis, malware analysis, and digital evidence collection.</p>
+        <a href="departments/digital-forensics.html" class="dept-overview-card__link">View Department
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- Directory card -->
+      <article class="dept-overview-card" style="justify-content:center; align-items:flex-start; background:transparent; border-style:dashed;">
+        <p class="dept-overview-card__tag">FULL DIRECTORY</p>
+        <h3>See all departments at a glance</h3>
+        <p>Compare scope and responsibilities across all five NCERT operational departments in one place.</p>
+        <a href="workflow.html" class="dept-overview-card__link">Open Workflow
+          <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     NCERT SERVICES (Task 7 - Service Cards)
+     ============================================ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">WHAT WE OFFER</p>
+      <h2>Core NCERT Services</h2>
+      <p class="section-head__desc">NCERT provides a comprehensive suite of cybersecurity services to protect Pakistan's digital infrastructure and build national cyber resilience.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--green">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Incident Management</h3>
+        <p>National point of contact for detecting, analyzing, and responding to cyber threats and security breaches across Pakistan's critical infrastructure.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--cyan">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+        </div>
+        <h3>Security Audits</h3>
+        <p>Comprehensive national security audits for critical infrastructure across various sectors to identify vulnerabilities and recommend mitigation strategies.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--amber">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg>
+        </div>
+        <h3>Policy &amp; Regulation</h3>
+        <p>Formulating national cybersecurity policies, frameworks, and regulations to ensure a unified approach to digital governance across all government entities.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--blue">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Capacity Building</h3>
+        <p>Training programs to enhance cyber literacy and technical skills for government ministries, departments, academia, and the private sector.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--purple">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Cyber Aagahi</h3>
+        <p>National digital safety awareness campaigns educating citizens on cyber hygiene, protecting personal data, and safe internet practices.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon service-card__icon--red">
+          <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+        </div>
+        <h3>Forensic &amp; Malware Analysis</h3>
+        <p>Technical expertise to analyze cyber incidents, investigate malware, and mitigate the impact of malicious software on national systems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     WORKFLOW SECTION (Task 6)
+     ============================================ -->
+<section class="workflow" id="workflow">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">RESPONSE PROTOCOL</p>
+      <h2>How NCERT Responds to Cyber Threats</h2>
+      <p class="section-head__desc">Every incident follows the same eight-stage chain, grouped into four phases — Detect, Respond, Recover, and Learn. No stage is skipped, regardless of severity.</p>
+    </div>
+
+    <div class="phase-groups">
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 01 — DETECT</p>
+        <p class="phase-group__stages">Threat Detection<br>Alert Generation</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 02 — RESPOND</p>
+        <p class="phase-group__stages">Incident Analysis<br>Containment</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 03 — RECOVER</p>
+        <p class="phase-group__stages">Eradication<br>Recovery</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 04 — LEARN</p>
+        <p class="phase-group__stages">Reporting<br>Lessons Learned</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item">
+        <span class="timeline__index">01</span>
+        <div class="timeline__body">
+          <h3>Threat Detection</h3>
+          <p>Automated tooling and SOC analysts continuously monitor networks and endpoints to spot indicators of compromise (IOCs), suspicious patterns, and emerging threats across Pakistan's digital infrastructure.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">02</span>
+        <div class="timeline__body">
+          <h3>Alert Generation</h3>
+          <p>Confirmed threat indicators are converted into prioritized alerts classified by severity level and routed to the on-shift Security Operations Center team for immediate attention.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">03</span>
+        <div class="timeline__body">
+          <h3>Incident Analysis</h3>
+          <p>Analysts triage the alert — scoping the impact, identifying affected systems and data, determining the attack vector, and assessing the likely attacker intent and capability.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">04</span>
+        <div class="timeline__body">
+          <h3>Containment</h3>
+          <p>Affected systems are isolated to prevent the threat from spreading laterally while the investigation continues. Network segments are cordoned off and access controls are tightened.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">05</span>
+        <div class="timeline__body">
+          <h3>Eradication</h3>
+          <p>The root cause — malware, backdoor, compromised credentials, or vulnerability — is fully identified and removed from the environment through coordinated remediation.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">06</span>
+        <div class="timeline__body">
+          <h3>Recovery</h3>
+          <p>Systems are restored to normal operation from clean backups, patches are applied, and the environment is monitored closely for any signs of recurrence or residual compromise.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">07</span>
+        <div class="timeline__body">
+          <h3>Reporting</h3>
+          <p>A formal incident report is compiled for stakeholders, government regulators, and internal records — documenting the timeline, impact, actions taken, and recommendations.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">08</span>
+        <div class="timeline__body">
+          <h3>Lessons Learned</h3>
+          <p>The team conducts a thorough post-incident review. Findings are fed back into policies, detection rules, training programs, and tooling to strengthen future defenses.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="workflow.html" class="btn btn--ghost btn--lg">View Full Response Protocol →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     AWARENESS PROGRAMS
+     ============================================ -->
+<section class="programs" id="programs">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">CAPACITY BUILDING</p>
+      <h2>Training &amp; Awareness Programs</h2>
+      <p class="section-head__desc">NCERT runs specialized programs to develop cybersecurity talent and raise awareness across Pakistan.</p>
+    </div>
+
+    <div class="programs-grid">
+      <div class="program-card">
+        <div class="program-card__icon service-card__icon--green" style="border-radius:16px;display:flex;align-items:center;justify-content:center;width:64px;height:64px;background:rgba(0,229,155,0.1);border:1px solid rgba(0,229,155,0.15);">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" style="color:var(--accent-green)"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <div>
+          <h3>Junior Cyber Defender Program</h3>
+          <p>An online course designed for young learners (ages 7–14) teaching foundational cybersecurity skills, safe internet usage, and online privacy — building Pakistan's next generation of cyber defenders.</p>
+          <span class="program-card__tag program-card__tag--green">AGES 7-14</span>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <div class="program-card__icon service-card__icon--cyan" style="border-radius:16px;display:flex;align-items:center;justify-content:center;width:64px;height:64px;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.15);">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" style="color:var(--accent-cyan)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <div>
+          <h3>CyberNest Graduate Program</h3>
+          <p>A comprehensive training program for university graduates to develop professional cybersecurity skills, including SOC operations, penetration testing, and incident response methodologies.</p>
+          <span class="program-card__tag program-card__tag--cyan">GRADUATES</span>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <div class="program-card__icon" style="border-radius:16px;display:flex;align-items:center;justify-content:center;width:64px;height:64px;background:rgba(255,184,51,0.1);border:1px solid rgba(255,184,51,0.15);">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" style="color:var(--accent-amber)"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <div>
+          <h3>Cyber Aagahi (قومی ڈیجیٹل تحفظ سیریز)</h3>
+          <p>National digital safety awareness series educating citizens, parents, and students on digital safety, cyber hygiene, phishing prevention, and protecting personal data online.</p>
+          <span class="program-card__tag program-card__tag--green">PUBLIC AWARENESS</span>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <div class="program-card__icon" style="border-radius:16px;display:flex;align-items:center;justify-content:center;width:64px;height:64px;background:rgba(78,122,255,0.1);border:1px solid rgba(78,122,255,0.15);">
+          <svg class="icon icon--lg" viewBox="0 0 24 24" style="color:var(--accent-blue)"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <div>
+          <h3>Government Cyber Training</h3>
+          <p>Specialized training sessions for federal and provincial government ministries and departments on cyber resilience, compliance, security auditing, and SOC establishment.</p>
+          <span class="program-card__tag program-card__tag--cyan">GOVERNMENT</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     REPORT CTA
+     ============================================ -->
+<section class="report" id="report">
+  <div class="container report__inner">
+    <div>
+      <p class="eyebrow">SOC INTAKE</p>
+      <h2>Seen something suspicious?</h2>
+      <p>Report phishing attempts, active intrusions, data exposure, or any suspected compromise. The NCERT Security Operations Center triages every submission and responds within 24 hours.</p>
+    </div>
+    <a href="contact.html#report" class="btn btn--alert btn--lg">🚨 File a Report</a>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER (Task 7)
+     ============================================ -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__title">NCERT</span>
+      <p>National Cyber Emergency Response Team</p>
+      <p style="margin-top:8px; font-size:0.78rem;">Cabinet Division, Government of Pakistan<br>L-Block, Pak Secretariat, Islamabad</p>
+    </div>
+
+    <nav class="site-footer__links">
+      <a href="#departments">Departments</a>
+      <a href="workflow.html">How We Respond</a>
+      <a href="#services">Services</a>
+      <a href="contact.html#report">Report an Incident</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="site-footer__meta">
+      <p>© 2026 NCERT — National Cyber Emergency Response Team</p>
+      <p>Developed by: <strong>Muhammad Ahmed</strong></p>
+      <p>Student ID: <strong>023-23-0301</strong></p>
+      <p>Course: <strong>AI and Software Development</strong></p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>An official website of the Government of Pakistan</span>
+    <span>UAN: +92 51 1111 62378 | info@pkcert.gov.pk</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

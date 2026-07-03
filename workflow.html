@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How We Respond — NCERT Pakistan</title>
+<meta name="description" content="The eight-stage incident response protocol NCERT Pakistan follows for every confirmed cybersecurity event — from detection to lessons learned.">
+<link rel="icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="status-strip">
+  <div class="status-strip__inner">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-strip__text">NATIONAL THREAT LEVEL: <strong>ELEVATED</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">SOC MONITORING: <strong>ACTIVE 24/7</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">LAST SYNC: <strong id="syncTime">--:--:-- PKT</strong></span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a href="index.html" class="brand">
+      <img src="https://pkcert.gov.pk/assets/images/pk_cert_logo.png" alt="NCERT Pakistan Logo" class="brand__logo">
+      <span class="brand__text">
+        <span class="brand__title">NCERT</span>
+        <span class="brand__sub">National CERT of Pakistan</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="index.html#departments">Departments</a>
+      <a href="workflow.html" aria-current="page">How We Respond</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html#report" class="btn btn--alert header-cta">Report Incident</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb__sep">/</span>
+    <span class="breadcrumb__current">How We Respond</span>
+  </nav>
+</div>
+
+<section class="page-header">
+  <div class="container">
+    <span class="page-header__tag">RESPONSE PROTOCOL / NATIONAL STANDARD</span>
+    <h1 class="page-header__title">Every incident follows the same eight stages.</h1>
+    <p class="page-header__desc">No stage is skipped, regardless of severity. Each stage exists because a previous incident taught NCERT why it must — from the first automated alert to the after-action report that feeds back into national policy and defense capabilities.</p>
+  </div>
+</section>
+
+<section class="workflow" style="border-top:none;">
+  <div class="container">
+    <div class="phase-groups">
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 01 — DETECT</p>
+        <p class="phase-group__stages">Threat Detection<br>Alert Generation</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 02 — RESPOND</p>
+        <p class="phase-group__stages">Incident Analysis<br>Containment</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 03 — RECOVER</p>
+        <p class="phase-group__stages">Eradication<br>Recovery</p>
+      </div>
+      <div class="phase-group">
+        <p class="phase-group__label">PHASE 04 — LEARN</p>
+        <p class="phase-group__stages">Reporting<br>Lessons Learned</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item">
+        <span class="timeline__index">01</span>
+        <div class="timeline__body">
+          <h3>Threat Detection</h3>
+          <p>Automated tooling (IDS/IPS, SIEM, EDR) and SOC analysts continuously monitor national networks and endpoints to identify indicators of compromise (IOCs), suspicious traffic patterns, anomalous behavior, and emerging zero-day threats across Pakistan's critical digital infrastructure.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">02</span>
+        <div class="timeline__body">
+          <h3>Alert Generation</h3>
+          <p>Confirmed threat indicators are correlated, deduplicated, and converted into prioritized alerts classified by severity level (Critical, High, Medium, Low). These are immediately routed to the on-shift SOC team through the national SIEM platform for assessment.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">03</span>
+        <div class="timeline__body">
+          <h3>Incident Analysis</h3>
+          <p>Senior analysts triage each alert — scoping the blast radius, identifying affected systems and sensitive data, determining the attack vector and techniques (mapped to MITRE ATT&CK), and assessing the attacker's likely intent, capability, and sophistication level.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">04</span>
+        <div class="timeline__body">
+          <h3>Containment</h3>
+          <p>Affected systems are immediately isolated to prevent lateral movement. Network segments are cordoned off, compromised accounts are locked, firewall rules are updated, and forensic images are captured before any remediation begins to preserve evidence integrity.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">05</span>
+        <div class="timeline__body">
+          <h3>Eradication</h3>
+          <p>The root cause — whether malware, backdoor, compromised credentials, misconfiguration, or unpatched vulnerability — is thoroughly identified and surgically removed from the environment. All attack artifacts are cataloged for the Digital Forensics Laboratory.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">06</span>
+        <div class="timeline__body">
+          <h3>Recovery</h3>
+          <p>Systems are methodically restored to normal operation from verified clean backups. Critical patches are applied, configurations are hardened, and the environment is placed under enhanced monitoring for 30-90 days to detect any signs of persistence or recurrence.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">07</span>
+        <div class="timeline__body">
+          <h3>Reporting</h3>
+          <p>A comprehensive incident report is compiled documenting the full timeline, technical details, impact assessment, IOCs, actions taken, and remediation recommendations. This is shared with relevant government stakeholders, regulatory bodies, and CERT partners.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__index">08</span>
+        <div class="timeline__body">
+          <h3>Lessons Learned</h3>
+          <p>A structured post-incident review is conducted with all involved teams. Findings are systematically fed back into detection rules, security policies, training curricula, procurement decisions, and national cybersecurity strategy to continuously strengthen Pakistan's defenses.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="report" id="report">
+  <div class="container report__inner">
+    <div>
+      <p class="eyebrow">SOC INTAKE</p>
+      <h2>This protocol starts with a report.</h2>
+      <p>If you've spotted something suspicious, stage one begins the moment you tell us. Report to NCERT's Security Operations Center now.</p>
+    </div>
+    <a href="contact.html#report" class="btn btn--alert btn--lg">🚨 File a Report</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__title">NCERT</span>
+      <p>National Cyber Emergency Response Team</p>
+      <p style="margin-top:8px; font-size:0.78rem;">Cabinet Division, Government of Pakistan<br>L-Block, Pak Secretariat, Islamabad</p>
+    </div>
+    <nav class="site-footer__links">
+      <a href="index.html#departments">Departments</a>
+      <a href="workflow.html">How We Respond</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html#report">Report an Incident</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="site-footer__meta">
+      <p>© 2026 NCERT — National Cyber Emergency Response Team</p>
+      <p>Developed by: <strong>Muhammad Ahmed</strong></p>
+      <p>Student ID: <strong>023-23-0301</strong></p>
+      <p>Course: <strong>AI and Software Development</strong></p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>An official website of the Government of Pakistan</span>
+    <span>UAN: +92 51 1111 62378 | info@pkcert.gov.pk</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

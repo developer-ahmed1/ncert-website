@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Forensics Laboratory — NCERT Pakistan</title>
+<meta name="description" content="NCERT Digital Forensics Lab: Computer Forensics, Mobile Device Forensics, Memory Forensics, Disk Analysis, Malware Analysis, Digital Evidence Collection.">
+<link rel="icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="status-strip">
+  <div class="status-strip__inner">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-strip__text">NATIONAL THREAT LEVEL: <strong>ELEVATED</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">SOC MONITORING: <strong>ACTIVE 24/7</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">LAST SYNC: <strong id="syncTime">--:--:-- PKT</strong></span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a href="../index.html" class="brand">
+      <img src="https://pkcert.gov.pk/assets/images/pk_cert_logo.png" alt="NCERT Pakistan Logo" class="brand__logo">
+      <span class="brand__text">
+        <span class="brand__title">NCERT</span>
+        <span class="brand__sub">National CERT of Pakistan</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#departments" aria-current="page">Departments</a>
+      <a href="../workflow.html">How We Respond</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <a href="../contact.html#report" class="btn btn--alert header-cta">Report Incident</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="breadcrumb__sep">/</span>
+    <a href="../index.html#departments">Departments</a>
+    <span class="breadcrumb__sep">/</span>
+    <span class="breadcrumb__current">Digital Forensics Laboratory</span>
+  </nav>
+</div>
+
+<section class="page-header">
+  <div class="container">
+    <span class="page-header__tag">DEPT-05 / DIGITAL FORENSICS</span>
+    <h1 class="page-header__title">Digital Forensics Laboratory</h1>
+    <p class="page-header__desc">Recovering, preserving, and analyzing digital evidence to a forensically sound standard — supporting incident investigations, law enforcement coordination, and national cybersecurity intelligence.</p>
+  </div>
+</section>
+
+<section class="departments" style="padding-top:0;">
+  <div class="container">
+    <div class="responsibility-grid">
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <div>
+          <h3>Computer Forensics</h3>
+          <p>Systematic investigation of computer systems involved in cybersecurity incidents. This includes forensic imaging of hard drives, analysis of file systems, recovery of deleted data, timeline reconstruction, registry analysis on Windows systems, and identification of unauthorized activities and data exfiltration.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        <div>
+          <h3>Mobile Device Forensics</h3>
+          <p>Extracting and analyzing data from smartphones, tablets, and other mobile devices. Using specialized tools for logical and physical extraction of call logs, messages, application data, location history, and encrypted data from both Android and iOS devices following chain-of-custody protocols.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        <div>
+          <h3>Memory Forensics</h3>
+          <p>Analyzing volatile memory (RAM) dumps to identify running processes, network connections, loaded modules, encryption keys, injected code, and malware artifacts that may not be present on disk. Memory forensics is critical for detecting advanced fileless malware and rootkits.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <div>
+          <h3>Disk Analysis</h3>
+          <p>In-depth examination of storage media including hard disk drives, solid-state drives, USB devices, and RAID arrays. Techniques include partition analysis, file carving from unallocated space, slack space analysis, and forensic timeline creation to reconstruct attacker activities.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
+        <div>
+          <h3>Malware Analysis</h3>
+          <p>Static and dynamic analysis of malicious software in sandboxed environments to understand its behavior, capabilities, command-and-control infrastructure, and indicators of compromise. Results are used to develop detection signatures, remediation procedures, and feed national threat intelligence.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        <div>
+          <h3>Digital Evidence Collection</h3>
+          <p>Proper acquisition, documentation, and preservation of digital evidence following strict chain-of-custody procedures. Evidence is collected using write-blockers, forensically verified imaging tools, and cryptographic hashing to ensure admissibility in legal proceedings and regulatory investigations.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="related-nav">
+      <a href="grc.html" class="related-nav__link">
+        ← PREV DEPT
+        <span class="title">Governance, Risk &amp; Compliance</span>
+      </a>
+      <a href="../index.html#departments" class="related-nav__link related-nav__link--next">
+        VIEW ALL →
+        <span class="title">All Departments</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__title">NCERT</span>
+      <p>National Cyber Emergency Response Team</p>
+      <p style="margin-top:8px; font-size:0.78rem;">Cabinet Division, Government of Pakistan<br>L-Block, Pak Secretariat, Islamabad</p>
+    </div>
+    <nav class="site-footer__links">
+      <a href="../index.html#departments">Departments</a>
+      <a href="../workflow.html">How We Respond</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../contact.html#report">Report an Incident</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <div class="site-footer__meta">
+      <p>© 2026 NCERT — National Cyber Emergency Response Team</p>
+      <p>Developed by: <strong>Muhammad Ahmed</strong></p>
+      <p>Student ID: <strong>023-23-0301</strong></p>
+      <p>Course: <strong>AI and Software Development</strong></p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>An official website of the Government of Pakistan</span>
+    <span>UAN: +92 51 1111 62378 | info@pkcert.gov.pk</span>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

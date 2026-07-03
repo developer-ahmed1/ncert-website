@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — NCERT Pakistan</title>
+<meta name="description" content="Reach NCERT Pakistan to report a cybersecurity incident or make a general enquiry. UAN: +92 51 1111 62378.">
+<link rel="icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="status-strip">
+  <div class="status-strip__inner">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-strip__text">NATIONAL THREAT LEVEL: <strong>ELEVATED</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">SOC MONITORING: <strong>ACTIVE 24/7</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">LAST SYNC: <strong id="syncTime">--:--:-- PKT</strong></span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a href="index.html" class="brand">
+      <img src="https://pkcert.gov.pk/assets/images/pk_cert_logo.png" alt="NCERT Pakistan Logo" class="brand__logo">
+      <span class="brand__text">
+        <span class="brand__title">NCERT</span>
+        <span class="brand__sub">National CERT of Pakistan</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="index.html#departments">Departments</a>
+      <a href="workflow.html">How We Respond</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a href="contact.html#report" class="btn btn--alert header-cta">Report Incident</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb__sep">/</span>
+    <span class="breadcrumb__current">Contact</span>
+  </nav>
+</div>
+
+<section class="page-header contact-page-header" id="report">
+  <div class="container">
+    <span class="page-header__tag">SOC INTAKE / INCIDENT REPORTING</span>
+    <h1 class="page-header__title">Contact NCERT Pakistan</h1>
+    <p class="page-header__desc">Report phishing attempts, active intrusions, data exposure, or any suspected compromise. The NCERT Security Operations Center triages every submission and responds to critical incidents within hours.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container">
+    <div class="contact__grid">
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Muhammad Ahmed" required>
+        </div>
+        <div class="form-row">
+          <label for="org">Organization</label>
+          <input type="text" id="org" name="org" placeholder="Ministry / Department / Company">
+        </div>
+        <div class="form-row">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@organisation.gov.pk" required>
+        </div>
+        <div class="form-row">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option>Incident Report</option>
+            <option>Phishing / Social Engineering</option>
+            <option>Malware / Ransomware</option>
+            <option>Data Breach</option>
+            <option>Vulnerability Disclosure</option>
+            <option>General Enquiry</option>
+            <option>Partnership / Collaboration</option>
+            <option>Media Enquiry</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Incident Details</label>
+          <textarea id="message" name="message" rows="6" placeholder="Describe what you observed, when it happened, which systems are affected, and any indicators of compromise (IOCs)." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--alert btn--lg">🛡️ Submit Report</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+
+      <div class="contact-info">
+        <div class="contact-info__card">
+          <span class="contact-info__label">UAN (Universal Access Number)</span>
+          <span class="contact-info__value">+92 51 1111 62378</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Email - General</span>
+          <span class="contact-info__value">info@pkcert.gov.pk</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Email - Incident Reporting</span>
+          <span class="contact-info__value">incident@pkcert.gov.pk</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Headquarters</span>
+          <span class="contact-info__value">L-Block, Pak Secretariat<br>Islamabad, Pakistan</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Parent Organization</span>
+          <span class="contact-info__value">Cabinet Division<br>Government of Pakistan</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Operating Hours</span>
+          <span class="contact-info__value">SOC: 24 / 7 / 365<br>Front Office: Mon–Fri, 09:00–17:00 PKT</span>
+        </div>
+        <div class="contact-info__card">
+          <span class="contact-info__label">Official Website</span>
+          <span class="contact-info__value"><a href="https://pkcert.gov.pk" target="_blank" rel="noopener" style="color:var(--accent-green);">pkcert.gov.pk</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__title">NCERT</span>
+      <p>National Cyber Emergency Response Team</p>
+      <p style="margin-top:8px; font-size:0.78rem;">Cabinet Division, Government of Pakistan<br>L-Block, Pak Secretariat, Islamabad</p>
+    </div>
+    <nav class="site-footer__links">
+      <a href="index.html#departments">Departments</a>
+      <a href="workflow.html">How We Respond</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html#report">Report an Incident</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="site-footer__meta">
+      <p>© 2026 NCERT — National Cyber Emergency Response Team</p>
+      <p>Developed by: <strong>Muhammad Ahmed</strong></p>
+      <p>Student ID: <strong>023-23-0301</strong></p>
+      <p>Course: <strong>AI and Software Development</strong></p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>An official website of the Government of Pakistan</span>
+    <span>UAN: +92 51 1111 62378 | info@pkcert.gov.pk</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

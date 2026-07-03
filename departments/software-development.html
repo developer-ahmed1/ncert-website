@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Software Development — NCERT Pakistan</title>
+<meta name="description" content="NCERT Software Development Department: Secure Software Development, Web/Mobile Applications, API Development, DevSecOps, and Secure Coding Practices.">
+<link class="icon" href="https://pkcert.gov.pk/assets/images/cropped-cropped-pk-cert-logo-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="status-strip">
+  <div class="status-strip__inner">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-strip__text">NATIONAL THREAT LEVEL: <strong>ELEVATED</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">SOC MONITORING: <strong>ACTIVE 24/7</strong></span>
+    <span class="status-strip__sep">|</span>
+    <span class="status-strip__text">LAST SYNC: <strong id="syncTime">--:--:-- PKT</strong></span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a href="../index.html" class="brand">
+      <img src="https://pkcert.gov.pk/assets/images/pk_cert_logo.png" alt="NCERT Pakistan Logo" class="brand__logo">
+      <span class="brand__text">
+        <span class="brand__title">NCERT</span>
+        <span class="brand__sub">National CERT of Pakistan</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#departments" aria-current="page">Departments</a>
+      <a href="../workflow.html">How We Respond</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <a href="../contact.html#report" class="btn btn--alert header-cta">Report Incident</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="breadcrumb__sep">/</span>
+    <a href="../index.html#departments">Departments</a>
+    <span class="breadcrumb__sep">/</span>
+    <span class="breadcrumb__current">Software Development</span>
+  </nav>
+</div>
+
+<section class="page-header">
+  <div class="container">
+    <span class="page-header__tag">DEPT-03 / SOFTWARE DEVELOPMENT</span>
+    <h1 class="page-header__title">Software Development Department</h1>
+    <p class="page-header__desc">Building the secure tools, platforms, and applications that NCERT and Pakistan's government agencies run on — with security engineered in from the very first line of code.</p>
+  </div>
+</section>
+
+<section class="departments" style="padding-top:0;">
+  <div class="container">
+    <div class="responsibility-grid">
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11l3 3 5-6"/></svg>
+        <div>
+          <h3>Secure Software Development</h3>
+          <p>Following a Security Development Lifecycle (SDL) methodology that integrates security at every phase — from requirements gathering and threat modeling through design, implementation, testing, and deployment. All code undergoes static and dynamic analysis before release.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M8 8l-2 3 2 3M16 8l2 3-2 3"/></svg>
+        <div>
+          <h3>Web Applications</h3>
+          <p>Developing secure government web portals, dashboards, incident management systems, and internal tools. Following OWASP Top 10 guidelines, implementing proper authentication, authorization, input validation, and security headers to protect against common web vulnerabilities.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        <div>
+          <h3>Mobile Applications</h3>
+          <p>Building secure mobile applications for Android and iOS platforms for government use and public-facing cybersecurity tools. Implementing certificate pinning, secure local storage, biometric authentication, and protection against reverse engineering and tampering.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        <div>
+          <h3>API Development</h3>
+          <p>Designing and implementing secure RESTful and GraphQL APIs for inter-agency data sharing, threat intelligence exchange, and system integration. APIs follow OAuth 2.0, rate limiting, input validation, and encryption standards to prevent abuse and data leakage.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        <div>
+          <h3>DevSecOps</h3>
+          <p>Integrating security practices into CI/CD pipelines with automated vulnerability scanning (SAST/DAST), dependency checking, container security scanning, infrastructure-as-code validation, and automated compliance checks before any code reaches production.</p>
+        </div>
+      </div>
+
+      <div class="responsibility-card">
+        <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6"/><path d="M16 6l5 6-5 6"/><path d="M13.5 4l-3 16"/></svg>
+        <div>
+          <h3>Secure Coding Practices</h3>
+          <p>Enforcing secure coding standards across all development projects — including input sanitization, parameterized queries, proper error handling, secure session management, encryption of sensitive data, and regular peer code reviews focused on security implications.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="related-nav">
+      <a href="soc.html" class="related-nav__link">
+        ← PREV DEPT
+        <span class="title">Security Operations Center</span>
+      </a>
+      <a href="grc.html" class="related-nav__link related-nav__link--next">
+        NEXT DEPT →
+        <span class="title">Governance, Risk &amp; Compliance</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__title">NCERT</span>
+      <p>National Cyber Emergency Response Team</p>
+      <p style="margin-top:8px; font-size:0.78rem;">Cabinet Division, Government of Pakistan<br>L-Block, Pak Secretariat, Islamabad</p>
+    </div>
+    <nav class="site-footer__links">
+      <a href="../index.html#departments">Departments</a>
+      <a href="../workflow.html">How We Respond</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../contact.html#report">Report an Incident</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <div class="site-footer__meta">
+      <p>© 2026 NCERT — National Cyber Emergency Response Team</p>
+      <p>Developed by: <strong>Muhammad Ahmed</strong></p>
+      <p>Student ID: <strong>023-23-0301</strong></p>
+      <p>Course: <strong>AI and Software Development</strong></p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>An official website of the Government of Pakistan</span>
+    <span>UAN: +92 51 1111 62378 | info@pkcert.gov.pk</span>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
